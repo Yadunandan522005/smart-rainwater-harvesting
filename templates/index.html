@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<!-- ✅ IMPORTANT FIX -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Rainwater Harvesting</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+/* HEADER */
+.header {
+    padding: 50px 20px 20px;
+}
+
+.header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 16px;
+    color: #cfd8dc;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    width: 280px;
+    border-radius: 15px;
+
+    /* ✅ Safari fix */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* ICON */
+.icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #00c6ff;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #00ffcc;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- ✅ HEADER ADDED -->
+<div class="header">
+    <h1>💧 Smart Rainwater Harvesting</h1>
+    <p>Analyze rainfall, calculate water, and make smart decisions</p>
+</div>
+
+<div class="container">
+
+    <!-- CALCULATOR -->
+    <div class="card">
+        <div class="icon">🧮</div>
+        <h2>Calculator</h2>
+        <p>Estimate water collection based on your roof area</p>
+        <a href="/calculator" class="btn">Open Calculator</a>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="card">
+        <div class="icon">📊</div>
+        <h2>Dashboard</h2>
+        <p>View rainfall analytics and predictions</p>
+        <a href="/dashboard" class="btn">Open Dashboard</a>
+    </div>
+
+</div>
+
+</body>
+</html>

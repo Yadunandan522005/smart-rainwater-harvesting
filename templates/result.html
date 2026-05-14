@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Result</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    /* ✅ SAME BACKGROUND AS HOMEPAGE */
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* CARD */
+.container {
+    background: rgba(255,255,255,0.08);
+    padding: 30px;
+    border-radius: 15px;
+    width: 420px;
+
+    text-align: center;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+/* HEADINGS */
+h2 {
+    margin-bottom: 10px;
+}
+
+/* TEXT STYLES */
+.info {
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.highlight {
+    color: #00ffcc;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* SECTION DIVIDER */
+hr {
+    border: 0.5px solid rgba(255,255,255,0.2);
+    margin: 20px 0;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 18px;
+    border-radius: 8px;
+
+    background: #00c6ff;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #00ffcc;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>📊 Result</h2>
+
+    <p class="info">📍 <b>Location:</b> {{location}}</p>
+    <p class="info">🌧️ <b>Rainfall:</b> {{rainfall}} mm</p>
+    <p class="info">💧 <b>Water Collected:</b> {{water}} liters</p>
+
+    <p class="highlight">
+        You can meet approximately {{coverage}}% of your yearly water demand.
+    </p>
+
+    <hr>
+
+    <h3>🏆 Recommended Tank</h3>
+    <p>{{tank}} Liters</p>
+
+    <hr>
+
+    <h3>🔧 Water Usage Suggestion</h3>
+    <p>{{method}}</p>
+
+    <hr>
+
+    <h3>💰 Savings</h3>
+    <p>₹{{savings}}</p>
+    <p>Payback: {{payback}} years</p>
+
+    <br>
+
+    <a href="/calculator" class="btn">⬅ Back</a>
+    <a href="/pdf" class="btn">⬇ Download Report</a>
+
+</div>
+
+</body>
+</html>
